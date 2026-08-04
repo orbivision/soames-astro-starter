@@ -1,0 +1,9 @@
+/* Your site's global CSS.
+ *
+ * This file shadows the theme's `@theme/styles/site-overrides.css` (an empty
+ * placeholder). The theme's Base.astro imports it LAST, so rules you write here
+ * win the cascade against the theme's own styles without any !important.
+ *
+ * Same idea for any other theme file: create `src/overrides/<path>` and it
+ * replaces the theme's `<path>` wholesale. See the README.
+ */

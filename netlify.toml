@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Set WORDPRESS_GRAPHQL_URL as a build environment variable in your host's UI —
+# it is not committed here, since `.env` is git-ignored.
