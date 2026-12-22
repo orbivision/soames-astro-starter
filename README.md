@@ -136,12 +136,13 @@ in the Knowledge Base.
 
 ## Keeping up with the theme
 
-`soames-astro-theme` is pinned in `package.json` as `^0.1.19`. While the theme is pre-1.0,
-that range covers patch releases only — a new minor (`0.2.0`) won't be picked up
-automatically. Bump it deliberately when you want to move:
+The starter tracks theme patches within the current minor version. A clean
+`npm ci` installs the exact version in `package-lock.json`. Existing projects
+keep their own lockfile when the starter updates. To upgrade deliberately,
+check compatibility first, then run the following and commit both package files.
 
 ```bash
-npm install soames-astro-theme@latest
+npm install soames-astro-theme@latest --prefer-online
 ```
 
 The plugin and the theme are two halves of one contract — the plugin emits block markup,
